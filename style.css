@@ -20,3 +20,11 @@
 .project-thumb img[src$="rocketfresh-cover.png"]{transform:scale(1.09);transform-origin:center top}
 
 .storyboard-detail-cover{aspect-ratio:16/9}.storyboard-detail-cover img{object-fit:contain}
+
+/* Project detail additions: preserve the shared COMPASS layout. */
+.detail-cover.project-detail-art{height:auto;aspect-ratio:auto;background:transparent;overflow:visible}
+.detail-cover.project-detail-art img{display:block;width:100%;height:auto;object-fit:contain}
+.device-preview-group+.device-preview-group{border-top:1px solid var(--line);margin-top:48px;padding-top:36px}
+.device-heading{font-size:23px;margin-bottom:24px}
+.pending-link,[data-project][aria-disabled="true"]{cursor:default}
+.pending-label{color:var(--orange);font-size:13px;font-weight:650}
