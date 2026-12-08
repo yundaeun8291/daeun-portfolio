@@ -9,7 +9,7 @@
       const storyboard = card.dataset.variant === 'storyboard';
       card.hidden = value === 'storyboard'
         ? !storyboard
-        : storyboard || (value !== 'all' && !card.dataset.types.split(' ').includes(value));
+        : value !== 'all' && (storyboard || !card.dataset.types.split(' ').includes(value));
     });
   }
   filterButtons.forEach(button => button.addEventListener('click', () => filterProjects(button.dataset.filter)));
