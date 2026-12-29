@@ -36,7 +36,7 @@
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   const navLinks = [...document.querySelectorAll('.nav-links a')];
   if (navLinks.length && 'IntersectionObserver' in window) {
-    const groups={home:'home',guide:'resume',resume:'resume',projects:'projects','all-projects':'projects',about:'about',working:'about',career:'career',skills:'skills',tools:'skills',contact:'contact'};
+    const groups={home:'home',study:'study',guide:'resume',resume:'resume',projects:'projects','all-projects':'projects',about:'about',working:'about',career:'career',skills:'skills',tools:'skills',contact:'contact'};
 
     // 탱탱볼: 선택된 메뉴 아래에서 공이 튀어 다음 메뉴로 이동합니다.
     const navBar = navLinks[0].parentElement;
