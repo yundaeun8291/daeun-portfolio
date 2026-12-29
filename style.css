@@ -68,3 +68,17 @@
 
 /* 형광펜 */
 .hl{color:inherit;background:linear-gradient(transparent 8%,#fcd9bd 8%,#fcd9bd 94%,transparent 94%);padding:0 3px;border-radius:2px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+
+/* Natural-ratio activity galleries: no empty fixed-height image frames. */
+.process-grid:has(.image-button){display:block;column-count:3;column-gap:24px}
+.process-grid:has(.image-button)>.process-card{display:inline-block;width:100%;break-inside:avoid;margin:0 0 32px;vertical-align:top}
+.process-card .image-button{display:block;width:100%;height:auto;max-height:none;aspect-ratio:auto;background:transparent;overflow:hidden}
+.process-card .image-button img,.activity-stage .process-card img,.activity-photos .process-card img{display:block;width:100%;height:auto;max-height:none;object-fit:contain;background:transparent}
+.preview-grid{align-items:start}
+.portrait-document-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 28px}
+.portrait-document-grid .image-button{height:auto;aspect-ratio:auto;background:white}
+.portrait-document-grid .image-button img{display:block;width:100%;height:auto;object-fit:contain}
+.portrait-document-grid .source-page{display:block;margin-top:5px}
+@media(max-width:1000px){.process-grid:has(.image-button){column-count:2}}
+@media(max-width:760px){.process-grid:has(.image-button){column-count:1}.portrait-document-grid{gap:28px 16px}}
+@media(max-width:540px){.portrait-document-grid{grid-template-columns:1fr}}
